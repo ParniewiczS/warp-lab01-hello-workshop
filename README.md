@@ -8,3 +8,6 @@ Konsolowa aplikacja C#/.NET utworzona na laboratorium.
 
 ## Kontakt
 Autor: Student
+
+Zespół: Warsztat Programisty
+
